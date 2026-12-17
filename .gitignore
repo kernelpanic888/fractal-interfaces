@@ -1,0 +1,9 @@
+.lake/
+.DS_Store
+node_modules/
+test-output/
+__pycache__/
+*.olean
+graph-check
+lean-replay.log
+graph-replay.log

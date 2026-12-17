@@ -1,0 +1,27 @@
+FI-01 · Draft · 17 December 2026
+Bilingual research map verification
+
+Byline and translation
+The opening question and hypothesis share one credit. On narrow screens the line wraps without splitting the name. Switching RU / EN preserves the selected node, step, settings, sensor history, open proof and reading position.
+
+Mathematics
+Lean 4.31.0 exited with code 0 with warnings treated as errors. Running the archived source against the installed Mathlib build produced the same log. All 148 theorems including auxiliary lemmas, 4 equivalences, their line ranges and all 152 dependency reports were compared with the source and log in both languages. Only propext, Classical.choice and Quot.sound appeared. The source is unchanged. A fresh download of dependencies was not tested.
+
+A separate program constructed every finite graph from level 0 to 10 from the eight connection rules checked against Lean. All graphs were connected, with no loops or duplicate edges. Contracting each group of five and removing collapsed edges recovered exactly the previous graph. Level X has 9,765,625 vertices, 19,531,248 edges and 9,765,624 independent cycles.
+
+Reader and experiments
+Chrome at 21 widths from 320 to 1446 pixels. Interactive scenarios ran at 360 and 1220 pixels. Each language passed 135 controller runs and 1,755 cross sections. Tests covered 12 steps for both sensors, both readout rules at all five protected prefix lengths, 152 expandable entries and 21 red lines. All 132 internal links in each version have a target. All 24 PNGs and all frames of three GIFs decoded successfully, 143 + 143 + 85.
+
+Corrections
+The head_front entry now contains only line 266. The front_eq proof has its own entry at lines 267–269. The D = 0 legend describes stationary markers. The links in the selfhood section wrap within the available width. The text clarifies the one-bit observation and how fine branches appear at depth X. The link to Nicholas of Cusa now opens chapter II, 5.
+
+External links
+The 28 distinct URLs including languages and fragments point to 24 resources. All returned HTTP 200. Chrome verified 19 links into Chambers of Reason, including the English chapters corresponding to hidden Russian sections. BS-01, ER-01, IG-01 and TMI require selecting EN in the external reader. The homepage opened in English in a clean session. Its RU button worked.
+
+Scope
+The theorems concern the given models. Under the chosen adjacency rule, the set of addresses with a neighbor has the whole infinite address space as its boundary. This does not establish the nature of reality, selfhood or quantum foam. Testing the interface and links is separate from formal verification and independent scientific review.
+
+SHA-256
+ff65a28064b8652d2eef51b65cfc37cebe451d6727e491878721c9e158301ea5  interface.html
+cb4130a64e2b74fcb4fc031025fbca9c0d8146dcc07d6274ad6df0ad0c0ef190  interface-en.html
+2a1158d25972de2aa7e33e0948a0997d0f8bf6510b4646578e3db14d1ed4e73b  Point.lean

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this research draft using the metadata below."
+title: "FI-01 · Fractal Interfaces / Фрактальные интерфейсы"
+type: software
+authors:
+  - family-names: Salkutsan
+    given-names: Aleksey
+    orcid: "https://orcid.org/0009-0006-8717-0492"
+version: "1.0.0"
+date-released: "2026-12-18"
+repository-code: "https://github.com/kernelpanic888/fractal-interfaces"
+url: "https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/fractal-interfaces/en/"
+keywords:
+  - inverse limits
+  - topology
+  - graph theory
+  - Lean 4
+  - formal verification

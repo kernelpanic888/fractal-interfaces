@@ -1,0 +1,11 @@
+0  V=1  E=0  components=1  beta1=0  no loops or parallel edges, projection OK
+1  V=5  E=8  components=1  beta1=4  no loops or parallel edges, projection OK
+2  V=25  E=48  components=1  beta1=24  no loops or parallel edges, projection OK
+3  V=125  E=248  components=1  beta1=124  no loops or parallel edges, projection OK
+4  V=625  E=1248  components=1  beta1=624  no loops or parallel edges, projection OK
+5  V=3125  E=6248  components=1  beta1=3124  no loops or parallel edges, projection OK
+6  V=15625  E=31248  components=1  beta1=15624  no loops or parallel edges, projection OK
+7  V=78125  E=156248  components=1  beta1=78124  no loops or parallel edges, projection OK
+8  V=390625  E=781248  components=1  beta1=390624  no loops or parallel edges, projection OK
+9  V=1953125  E=3906248  components=1  beta1=1953124  no loops or parallel edges, projection OK
+10  V=9765625  E=19531248  components=1  beta1=9765624  no loops or parallel edges, projection OK
