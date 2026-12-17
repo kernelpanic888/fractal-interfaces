@@ -7,6 +7,7 @@ authors:
     given-names: Aleksey
     orcid: "https://orcid.org/0009-0006-8717-0492"
 version: "1.0.0"
+doi: "10.5281/zenodo.25361713"
 date-released: "2026-12-18"
 repository-code: "https://github.com/kernelpanic888/fractal-interfaces"
 url: "https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/fractal-interfaces/en/"

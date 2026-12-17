@@ -1,0 +1,94 @@
+{
+  "checked_at": "2026-12-18T00:18:45.455169+01:00",
+  "record": "https://zenodo.org/records/25361713",
+  "version_doi": "10.5281/zenodo.25361713",
+  "concept_doi": "10.5281/zenodo.25361712",
+  "resolution": {
+    "10.5281/zenodo.25361713": "https://zenodo.org/records/25361713",
+    "10.5281/zenodo.25361712": "https://zenodo.org/records/25361713"
+  },
+  "author": {
+    "name": "Salkutsan, Aleksey",
+    "affiliation": null,
+    "orcid": "0009-0006-8717-0492"
+  },
+  "version": "1.0.0",
+  "github": "https://github.com/kernelpanic888/fractal-interfaces/releases/tag/v1.0.0",
+  "tag_commit": "32000ff0b822e3836a32676e6fa57c10701c8566",
+  "archive_sha256": "63bfdb1bd68757d6c69bb54bcc59567f6443d4dc851e0e69f3de3a6a82b3a3f0",
+  "archive_size": 9205438,
+  "bytes_equal": true,
+  "volumes": 11,
+  "files": [
+    {
+      "name": "FI-01-START-HERE.txt",
+      "sha256": "28189b4c32c9856d98b255dc1299ceea12562c08d62c7c5bd3d1d5ba0307bfd1",
+      "size": 4140
+    },
+    {
+      "name": "FI-01-fractal-interfaces-v1.0.0.zip.001",
+      "sha256": "6909c005e0e591b72cfebeb5a2a1b34847c89f1f8f3481520294b9f104377bae",
+      "size": 850000
+    },
+    {
+      "name": "FI-01-fractal-interfaces-v1.0.0.zip.002",
+      "sha256": "2fba2843d3d4e6f3a249eb394c5f4f99e264e47d39fe92c1469d2aaf2d271b0a",
+      "size": 850000
+    },
+    {
+      "name": "FI-01-fractal-interfaces-v1.0.0.zip.003",
+      "sha256": "4caebcaf2e7033b6e3a6dcffa4106e739959251d16cfc005d7c4e2d0a6e4f765",
+      "size": 850000
+    },
+    {
+      "name": "FI-01-fractal-interfaces-v1.0.0.zip.004",
+      "sha256": "3554a390ce20333451419dc7f9ce53f3acba19b30af54da640722b18044a32bf",
+      "size": 850000
+    },
+    {
+      "name": "FI-01-fractal-interfaces-v1.0.0.zip.005",
+      "sha256": "e70c664ebd74524e67e526605e543167b5347e4c36fb65f1c1d1f95d7efe084f",
+      "size": 850000
+    },
+    {
+      "name": "FI-01-fractal-interfaces-v1.0.0.zip.006",
+      "sha256": "31062348e2b562ab13f0ea238d9f08ee21256fd6210b0f4c43e2b3a161289572",
+      "size": 850000
+    },
+    {
+      "name": "FI-01-fractal-interfaces-v1.0.0.zip.007",
+      "sha256": "a269178b162d63ea78941d1d4f3fe68f3c6bf17c11410ec1f218d534e3923ecc",
+      "size": 850000
+    },
+    {
+      "name": "FI-01-fractal-interfaces-v1.0.0.zip.008",
+      "sha256": "d3ab429d66fa5533952954d7cc2fef536f53cfa5c24adec331347bdc3483292f",
+      "size": 850000
+    },
+    {
+      "name": "FI-01-fractal-interfaces-v1.0.0.zip.009",
+      "sha256": "02f3338d15cd696a2a651eba34185e33bb9ca690e048caa250309d4ee5ea5c4d",
+      "size": 850000
+    },
+    {
+      "name": "FI-01-fractal-interfaces-v1.0.0.zip.010",
+      "sha256": "4f1a23bcadf84e09b46b3c3278dd43a21ee99b293354ca37635a04a22f782015",
+      "size": 850000
+    },
+    {
+      "name": "FI-01-fractal-interfaces-v1.0.0.zip.011",
+      "sha256": "0d1a3d55502dcb8ecc8a5fd85bb5bdc6d24947e809c3330173398f0447571f0f",
+      "size": 705438
+    },
+    {
+      "name": "FI-01-reader-and-Lean.zip",
+      "sha256": "8837b310cf6224a9c71e6275585866c17070966755f51ee1ee3c102e0cbc7de0",
+      "size": 339622
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "sha256": "91432113fb8d817bd5ccf5de983ad2b2640c936293fcdd1b96b5c63c4e9226b5",
+      "size": 102
+    }
+  ]
+}

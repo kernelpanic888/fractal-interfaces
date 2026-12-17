@@ -5,6 +5,8 @@
 
 [Read in English](https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/fractal-interfaces/en/) · [Читать по-русски](https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/fractal-interfaces/) · [Download / Скачать ZIP](https://github.com/kernelpanic888/fractal-interfaces/releases/download/v1.0.0/FI-01-fractal-interfaces-v1.0.0.zip) · [Lean 4](Point.lean)
 
+[DOI · 10.5281/zenodo.25361713](https://doi.org/10.5281/zenodo.25361713) · [All versions / Все версии](https://doi.org/10.5281/zenodo.25361712) · [Zenodo](https://zenodo.org/records/25361713)
+
 ![The five-point graph at depth three / Граф из пяти точек на третьем уровне](assets/fractal-interfaces.svg)
 
 > What if reality itself is the boundary between the first nothing and the second nothing?  
@@ -60,6 +62,14 @@ node verification/en.cjs
 node verification/switch.cjs
 node verification/layout.cjs
 ```
+
+**Citation / Для цитирования**
+
+Salkutsan, A. (2026). *FI-01 · Fractal Interfaces / Фрактальные интерфейсы* (1.0.0). Zenodo. [10.5281/zenodo.25361713](https://doi.org/10.5281/zenodo.25361713)
+
+The [single GitHub ZIP](https://github.com/kernelpanic888/fractal-interfaces/releases/download/v1.0.0/FI-01-fractal-interfaces-v1.0.0.zip) is identical to the 11 joined Zenodo volumes. For immediate reading, download the [compact reader with Lean](https://zenodo.org/records/25361713/files/FI-01-reader-and-Lean.zip?download=1). The separate GIFs, PNGs and cover are in the full package.
+
+Для чтения и проверки Lean достаточно [компактного архива](https://zenodo.org/records/25361713/files/FI-01-reader-and-Lean.zip?download=1). Полный ZIP на GitHub побайтно совпадает с архивом из 11 частей Zenodo. [Инструкция по сборке](https://zenodo.org/records/25361713/files/FI-01-START-HERE.txt?download=1) · [Результаты сверки / Verification](publication.json)
 
 ## Provenance / Происхождение
 
